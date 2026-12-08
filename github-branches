@@ -1,0 +1,7 @@
+@Zeus809 ➜ /workspaces/Simple-Interest-Calculator (main) $ git branch -avv
+* main                        f36955e [origin/main] Add curl command to fetch GitHub API data
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo f36955e Add curl command to fetch GitHub API data
+  remotes/origin/main         f36955e Add curl command to fetch GitHub API data
+  remotes/origin/main_Hemant  f36955e Add curl command to fetch GitHub API data
+@Zeus809 ➜ /workspaces/Simple-Interest-Calculator (main) $ 
